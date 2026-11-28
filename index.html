@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyBloom — Student Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#home"><span class="brand-mark">✿</span><span>Study<span>Bloom</span></span></a>
+    <div class="profile">
+      <div class="avatar">S</div>
+      <div><strong>Student Space</strong><small>Keep growing every day</small></div>
+    </div>
+    <p class="nav-label">MENU</p>
+    <nav>
+      <a class="nav-link active" href="#home"><span>⌂</span> Dashboard</a>
+      <a class="nav-link" href="#schedule"><span>▦</span> My Schedule</a>
+      <a class="nav-link" href="#tasks"><span>✓</span> To-do List</a>
+      <a class="nav-link" href="#calendar"><span>▣</span> Calendar</a>
+      <a class="nav-link" href="#about"><span>♡</span> About</a>
+    </nav>
+    <div class="sidebar-note"><span>☁</span><strong>Little steps add up.</strong><p>Stay organized, take breaks, and believe in yourself.</p></div>
+    <div class="side-bottom">Made for students <span>♥</span></div>
+  </aside>
+
+  <main class="main" id="home">
+    <header class="topbar">
+      <div><span class="eyebrow">YOUR SPACE TO SHINE</span><h1>Good day, student! <span>✦</span></h1><p>Make today count, one task at a time.</p></div>
+      <div class="top-actions"><span class="date-pill" id="todayDate">Today</span><button class="icon-btn" aria-label="Notifications">♧</button><div class="mini-avatar">S</div></div>
+    </header>
+
+    <section class="welcome-card">
+      <div class="welcome-copy"><span class="welcome-tag">✿ YOUR STUDY JOURNEY</span><h2>A fresh start,<br>and a bright new day.</h2><p>Plan your time, focus on what matters, and make room for success.</p><a href="#schedule" class="light-btn">View my schedule <span>→</span></a></div>
+      <div class="welcome-art" aria-hidden="true"><div class="sun"></div><div class="book book-one"></div><div class="book book-two"></div><div class="plant">✿</div><div class="sparkle">✦</div></div>
+    </section>
+
+    <section class="stats-grid">
+      <article class="stat-card"><div class="stat-icon lavender">▦</div><div><p>Classes today</p><strong>4</strong><small>Stay on track</small></div></article>
+      <article class="stat-card"><div class="stat-icon pink">✓</div><div><p>Tasks to finish</p><strong id="taskCount">3</strong><small>You've got this!</small></div></article>
+      <article class="stat-card"><div class="stat-icon peach">◷</div><div><p>Study goal</p><strong>2 hrs</strong><small>Little by little</small></div></article>
+    </section>
+
+    <div class="content-grid">
+      <section class="panel schedule-panel" id="schedule">
+        <div class="section-heading"><div><span class="eyebrow">YOUR DAY AT A GLANCE</span><h2>Today's schedule</h2></div><a href="#calendar" class="text-link">Full calendar ↗</a></div>
+        <div class="schedule-list">
+          <div class="schedule-item"><time>8:00<br><small>AM</small></time><div class="time-line"><i></i></div><div class="class-card lilac"><div><strong>Introduction to Computing</strong><small>Room 204 · Mr. Santos</small></div><span>8:00 – 9:30</span></div></div>
+          <div class="schedule-item"><time>9:45<br><small>AM</small></time><div class="time-line"><i></i></div><div class="class-card rose"><div><strong>Understanding the Self</strong><small>Room 105 · Ms. Reyes</small></div><span>9:45 – 11:15</span></div></div>
+          <div class="schedule-item"><time>1:00<br><small>PM</small></time><div class="time-line"><i></i></div><div class="class-card butter"><div><strong>Programming Fundamentals</strong><small>Computer Lab · Mr. Cruz</small></div><span>1:00 – 2:30</span></div></div>
+          <div class="schedule-item"><time>3:00<br><small>PM</small></time><div class="time-line"><i></i></div><div class="class-card mint"><div><strong>Purposive Communication</strong><small>Room 302 · Ms. Garcia</small></div><span>3:00 – 4:30</span></div></div>
+        </div>
+      </section>
+
+      <section class="panel tasks-panel" id="tasks">
+        <div class="section-heading"><div><span class="eyebrow">DON'T FORGET</span><h2>My to-do list</h2></div><span class="task-spark">✧</span></div>
+        <form id="taskForm" class="add-task"><input id="taskInput" type="text" placeholder="Add a new task..." aria-label="New task" required><button type="submit" aria-label="Add task">+</button></form>
+        <div class="task-list" id="taskList">
+          <label class="task-row"><input type="checkbox"><span class="custom-check"></span><span class="task-text"><strong>Finish programming activity</strong><small>Due today · School work</small></span><span class="task-dot purple-dot"></span></label>
+          <label class="task-row"><input type="checkbox"><span class="custom-check"></span><span class="task-text"><strong>Review lesson notes</strong><small>Due tomorrow · Review</small></span><span class="task-dot pink-dot"></span></label>
+          <label class="task-row"><input type="checkbox"><span class="custom-check"></span><span class="task-text"><strong>Prepare for quiz</strong><small>Friday · Study</small></span><span class="task-dot orange-dot"></span></label>
+        </div>
+        <p class="small-note">Every completed task is a little win. ✨</p>
+      </section>
+    </div>
+
+    <section class="panel calendar-panel" id="calendar">
+      <div class="section-heading"><div><span class="eyebrow">PLAN AHEAD</span><h2>Upcoming dates</h2></div><span class="month-label">November 2026</span></div>
+      <div class="upcoming-grid">
+        <div class="event"><div class="event-date"><strong>30</strong><small>MON</small></div><div><strong>Submit project proposal</strong><small>11:59 PM · Online submission</small></div><span class="event-type">PROJECT</span></div>
+        <div class="event"><div class="event-date pink-date"><strong>02</strong><small>WED</small></div><div><strong>Programming quiz</strong><small>1:00 PM · Computer Lab</small></div><span class="event-type pink-type">QUIZ</span></div>
+        <div class="event"><div class="event-date peach-date"><strong>05</strong><small>SAT</small></div><div><strong>Website prototype deadline</strong><small>All day · Submit online</small></div><span class="event-type peach-type">DEADLINE</span></div>
+      </div>
+    </section>
+
+    <section class="about-strip" id="about"><div class="about-flower">✿</div><div><h2>About StudyBloom</h2><p>StudyBloom is a student-friendly planner designed to make school life easier. It brings class schedules, assignments, and important dates together in one simple space. With a soft purple design and easy-to-use features, students can stay organized, manage their time, and feel more confident about their studies.</p></div></section>
+    <footer>© 2026 StudyBloom <span>Made with care for every learner ♡</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
